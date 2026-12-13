@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "blender": {
+        "type": "local",
+        "command": ["uvx", "blender-mcp"],
+        "timeout": {
+          "startup": 120000,
+          "catalog": 60000,
+          "execution": 3600000
+        }
+      }
+    }
+  }
+}

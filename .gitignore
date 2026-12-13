@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Build / render artefacts
+build/
+renders/
+*.blend1
+*.ifc
+
+# External upstream checkouts
+external/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets
+kaggle.json
+.env
